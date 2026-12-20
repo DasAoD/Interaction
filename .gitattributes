@@ -1,0 +1,4 @@
+* text=auto
+Library/Core/AceAddon-3.0/AceAddon-3.0.xml -text
+Library/Core/AceDB-3.0/AceDB-3.0.xml -text
+Library/Core/LibSerialize/lib.xml -text
